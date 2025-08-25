@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>บริการ - CorX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">
+        <img src="04.png" alt="โลโก้ร้าน">
+      </div>
+      <nav>
+        <a href="index.html">หน้าแรก</a>
+        <a href="services.html">บริการ</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="contact.html">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+     <section id="services" class="services">
+            <h2>บริการของเรา</h2>
+              <img src="services.png" alt="โปสเตอร์ร้าน">
+            <div class="service-card">
+                <h3>🛠️ ซ่อมคอมพิวเตอร์ทุกชนิด</h3>
+                <p>ตรวจเช็คและแก้ไขปัญหาคอมพิวเตอร์ ทั้งฮาร์ดแวร์และซอฟต์แวร์</p>
+                <p>เริ่มต้น 300 บาท</p>
+            </div>
+            <div class="service-card">
+                <h3>🧰 รับประกอบคอมพิวเตอร์ตามสเปก</h3>
+                <p>ประกอบคอมพิวเตอร์ตามความต้องการ เล่นเกม ทำงาน หรือกราฟิก</p>
+                <p>เริ่มต้น 500 บาท</p>
+            </div>
+            <div class="service-card">
+                <h3>🚀 อัปเกรดคอม</h3>
+                <p>เปลี่ยนอุปกรณ์ เช่น SSD, RAM, การ์ดจอ เพื่อเพิ่มประสิทธิภาพ</p>
+                <p>ราคาตามอุปกรณ์</p>
+            </div>
+        </section>
+        <section class="about">
+            <h2>เกี่ยวกับเรา</h2>
+            <p>เราคือทีมช่างผู้มีประสบการณ์ด้านไอทีมากกว่า 10 ปี ให้บริการแบบมืออาชีพ พร้อมรับประกันงานซ่อมทุกชิ้น</p>
+        </section>
+
+        <section class="contact">
+            <h2>ติดต่อเรา</h2>
+            <p>โทร: 0843670458</p>
+            <p>LINE: @0843670458</p>
+            <p>intrageram: x.pxy_06</p>
+            <p>fackbook: Chitsanuphong Bumrung</p>
+        </section>
+    </main>
+    <footer>
+        <p><b>ที่ตั้ง 222/47 ต.เขานิพันธ์ อ.เวียงสระ จ.สุราษฎร์ธานี </b></p>
+    </footer>
+    <script>
+    const text = "CorX Computer repair&assembly";
+    const typeSpeed = 100;
+    let i = 0;
+
+    function typeWriter() {
+        if (i < text.length) {
+            document.querySelector(".typewriter-text").innerHTML += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, typeSpeed);
+        }
+    }
+
+    window.onload = typeWriter;
+</script>
+
+</body>
+  </main>
+</body>
+</html>
